@@ -10,12 +10,18 @@
     "start": "bun run dist/index.mjs"
   },
   "dependencies": {
+    "@healos/shared": "workspace:*",
     "@test-evals/auth": "workspace:*",
     "@test-evals/db": "workspace:*",
     "@test-evals/env": "workspace:*",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.2",
+    "fuzzball": "^2.2.6",
     "hono": "^4.8.2",
+    "llm": "workspace:*",
+    "p-limit": "^7.3.0",
+    "pg": "^8.20.0",
     "zod": "catalog:"
   },
   "devDependencies": {

@@ -35,9 +35,12 @@
     "db:migrate": "turbo -F @test-evals/db db:migrate"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.92.0",
     "@test-evals/env": "workspace:*",
     "dotenv": "catalog:",
-    "zod": "catalog:"
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.20.0",
+    "zod": "^4.4.1"
   },
   "devDependencies": {
     "@test-evals/config": "workspace:*",
